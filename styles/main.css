@@ -11,6 +11,10 @@ main {
     align-items: center;
 }
 
+body {
+    background-color: darkseagreen;
+}
+
 header {
     display: flex;
     align-items: center;
@@ -29,9 +33,12 @@ img {
 
 
 @media (max-width: 767px) {
-   .container { 
+   .digitalclock { 
     display: flex;
     flex-direction: column; 
     text-align: center;
+   }
+   #c1, #c2 {
+    display: none;
    }
 }
